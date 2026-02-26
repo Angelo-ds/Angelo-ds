@@ -5,7 +5,7 @@ Sou Angelo, um Desenvolvedor Fullstack apaixonado por criar experiências de usu
 ## Habilidades
 - **Linguagens & Frameworks**: CSS, JavaScript, Python, HTML  
 - **Bancos de Dados**: MySQL  
-- **Tecnologias**: Schneider Electric, Arduino  
+- **Tecnologias**: Schneider Electric, Arduino, CLP, Inventor, Autocad
 
 ## Interesses
 - Desenvolvimento de Jogos  
