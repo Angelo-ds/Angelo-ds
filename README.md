@@ -1,16 +1,18 @@
-## Hi there 👋
+# Olá! 👋
 
-<!--
-**Angelo-ds/Angelo-ds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou Angelo, um Desenvolvedor Fullstack apaixonado por criar experiências de usuário fluidas e soluções de back-end robustas. Aqui vai um pouco sobre mim:
 
-Here are some ideas to get you started:
+## Habilidades
+- **Linguagens & Frameworks**: CSS, JavaScript, Python, HTML  
+- **Bancos de Dados**: MySQL  
+- **Tecnologias**: Schneider Electric, Arduino  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interesses
+- Desenvolvimento de Jogos  
+- Automação Residencial  
+
+## Em Breve!
+- 📧 Email: angelo@example.com  
+- 💡 Lema de Desenvolvedor: "Código é como humor. Quando você precisa explicar, é porque não está bom."  
+
+Fique à vontade para se conectar comigo!
