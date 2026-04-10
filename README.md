@@ -12,7 +12,7 @@ Sou Angelo, um Desenvolvedor Fullstack apaixonado por criar experiências de usu
 - Automação Residencial  
 
 ## Em Breve!
-- 📧 Email: angelo@example.com  
+- 📧 Email: angelo.b.ribeiro@aluno.senai.br
 - 💡 Lema de Desenvolvedor: "Código é como humor. Quando você precisa explicar, é porque não está bom."  
 
 Fique à vontade para se conectar comigo!
